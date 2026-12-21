@@ -26,7 +26,7 @@ int ribi::HistogramEqualizationerMenuDialog::ExecuteSpecific(const std::vector<s
   if (!fileio::FileIo().IsRegularFile(filename))
   {
     std::cout << "Please give the filename of an existing file" << std::endl;
-    return 0;
+    return 1;
   }
   const QImage source(filename.c_str());
   assert(!source.isNull());
