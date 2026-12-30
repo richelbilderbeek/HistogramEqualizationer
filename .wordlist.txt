@@ -2,3 +2,8 @@ Bilderbeek's
 Codecov
 HistogramEqualizationer
 Richèl
+CI
+GoatCounter
+Zensical
+ID
+GPL
